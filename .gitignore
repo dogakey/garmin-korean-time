@@ -1,0 +1,7 @@
+*.prg
+*.der
+*.pem
+bin/
+build/
+__pycache__/
+*.pyc

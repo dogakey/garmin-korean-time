@@ -1,0 +1,66 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher_icon.png"/>
+    <!-- 454x454 AMOLED 정적 배경 (전환 시 한 장만 메모리에 적재) -->
+    <bitmap id="BgHanji" filename="bg_hanji.png" dithering="floyd_steinberg"/>
+    <bitmap id="BgAngbu" filename="bg_angbu.png" dithering="floyd_steinberg"/>
+    <bitmap id="BgOrloj" filename="bg_orloj.png" dithering="floyd_steinberg"/>
+    <!-- 천문 판 달 위상 30단계 (00=삭 ~ 15=망 ~ 29=그믐 직전) -->
+    <bitmap id="Moon00" filename="moon_00.png"/>
+    <bitmap id="Moon01" filename="moon_01.png"/>
+    <bitmap id="Moon02" filename="moon_02.png"/>
+    <bitmap id="Moon03" filename="moon_03.png"/>
+    <bitmap id="Moon04" filename="moon_04.png"/>
+    <bitmap id="Moon05" filename="moon_05.png"/>
+    <bitmap id="Moon06" filename="moon_06.png"/>
+    <bitmap id="Moon07" filename="moon_07.png"/>
+    <bitmap id="Moon08" filename="moon_08.png"/>
+    <bitmap id="Moon09" filename="moon_09.png"/>
+    <bitmap id="Moon10" filename="moon_10.png"/>
+    <bitmap id="Moon11" filename="moon_11.png"/>
+    <bitmap id="Moon12" filename="moon_12.png"/>
+    <bitmap id="Moon13" filename="moon_13.png"/>
+    <bitmap id="Moon14" filename="moon_14.png"/>
+    <bitmap id="Moon15" filename="moon_15.png"/>
+    <bitmap id="Moon16" filename="moon_16.png"/>
+    <bitmap id="Moon17" filename="moon_17.png"/>
+    <bitmap id="Moon18" filename="moon_18.png"/>
+    <bitmap id="Moon19" filename="moon_19.png"/>
+    <bitmap id="Moon20" filename="moon_20.png"/>
+    <bitmap id="Moon21" filename="moon_21.png"/>
+    <bitmap id="Moon22" filename="moon_22.png"/>
+    <bitmap id="Moon23" filename="moon_23.png"/>
+    <bitmap id="Moon24" filename="moon_24.png"/>
+    <bitmap id="Moon25" filename="moon_25.png"/>
+    <bitmap id="Moon26" filename="moon_26.png"/>
+    <bitmap id="Moon27" filename="moon_27.png"/>
+    <bitmap id="Moon28" filename="moon_28.png"/>
+    <bitmap id="Moon29" filename="moon_29.png"/>
+    <!-- 앙부일구 구면 투영 알파 비트맵 (요일 7, 날짜 십의 자리 4, 일의 자리 10, 낙관 6) -->
+    <bitmap id="AngbuWdSun" filename="angbu_wd_sun.png"/>
+    <bitmap id="AngbuWdMon" filename="angbu_wd_mon.png"/>
+    <bitmap id="AngbuWdTue" filename="angbu_wd_tue.png"/>
+    <bitmap id="AngbuWdWed" filename="angbu_wd_wed.png"/>
+    <bitmap id="AngbuWdThu" filename="angbu_wd_thu.png"/>
+    <bitmap id="AngbuWdFri" filename="angbu_wd_fri.png"/>
+    <bitmap id="AngbuWdSat" filename="angbu_wd_sat.png"/>
+    <bitmap id="AngbuD10_0" filename="angbu_d10_0.png"/>
+    <bitmap id="AngbuD10_1" filename="angbu_d10_1.png"/>
+    <bitmap id="AngbuD10_2" filename="angbu_d10_2.png"/>
+    <bitmap id="AngbuD10_3" filename="angbu_d10_3.png"/>
+    <bitmap id="AngbuD01_0" filename="angbu_d01_0.png"/>
+    <bitmap id="AngbuD01_1" filename="angbu_d01_1.png"/>
+    <bitmap id="AngbuD01_2" filename="angbu_d01_2.png"/>
+    <bitmap id="AngbuD01_3" filename="angbu_d01_3.png"/>
+    <bitmap id="AngbuD01_4" filename="angbu_d01_4.png"/>
+    <bitmap id="AngbuD01_5" filename="angbu_d01_5.png"/>
+    <bitmap id="AngbuD01_6" filename="angbu_d01_6.png"/>
+    <bitmap id="AngbuD01_7" filename="angbu_d01_7.png"/>
+    <bitmap id="AngbuD01_8" filename="angbu_d01_8.png"/>
+    <bitmap id="AngbuD01_9" filename="angbu_d01_9.png"/>
+    <bitmap id="AngbuSeal0" filename="angbu_seal_0.png"/>
+    <bitmap id="AngbuSeal1" filename="angbu_seal_1.png"/>
+    <bitmap id="AngbuSeal2" filename="angbu_seal_2.png"/>
+    <bitmap id="AngbuSeal3" filename="angbu_seal_3.png"/>
+    <bitmap id="AngbuSeal4" filename="angbu_seal_4.png"/>
+    <bitmap id="AngbuSeal5" filename="angbu_seal_5.png"/>
+</drawables>

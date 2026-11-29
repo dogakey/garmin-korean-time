@@ -1,0 +1,239 @@
+{
+  "wd": [
+    {
+      "code": "sun",
+      "char": "일",
+      "file": "angbu_wd_sun.png",
+      "x": 248,
+      "y": 301,
+      "w": 20,
+      "h": 23
+    },
+    {
+      "code": "mon",
+      "char": "월",
+      "file": "angbu_wd_mon.png",
+      "x": 248,
+      "y": 300,
+      "w": 20,
+      "h": 24
+    },
+    {
+      "code": "tue",
+      "char": "화",
+      "file": "angbu_wd_tue.png",
+      "x": 247,
+      "y": 301,
+      "w": 24,
+      "h": 21
+    },
+    {
+      "code": "wed",
+      "char": "수",
+      "file": "angbu_wd_wed.png",
+      "x": 248,
+      "y": 302,
+      "w": 22,
+      "h": 20
+    },
+    {
+      "code": "thu",
+      "char": "목",
+      "file": "angbu_wd_thu.png",
+      "x": 248,
+      "y": 300,
+      "w": 22,
+      "h": 22
+    },
+    {
+      "code": "fri",
+      "char": "금",
+      "file": "angbu_wd_fri.png",
+      "x": 248,
+      "y": 300,
+      "w": 22,
+      "h": 23
+    },
+    {
+      "code": "sat",
+      "char": "토",
+      "file": "angbu_wd_sat.png",
+      "x": 248,
+      "y": 300,
+      "w": 22,
+      "h": 21
+    }
+  ],
+  "d10": [
+    {
+      "digit": 0,
+      "file": "angbu_d10_0.png",
+      "x": 241,
+      "y": 326,
+      "w": 20,
+      "h": 23
+    },
+    {
+      "digit": 1,
+      "file": "angbu_d10_1.png",
+      "x": 245,
+      "y": 327,
+      "w": 12,
+      "h": 21
+    },
+    {
+      "digit": 2,
+      "file": "angbu_d10_2.png",
+      "x": 240,
+      "y": 326,
+      "w": 21,
+      "h": 23
+    },
+    {
+      "digit": 3,
+      "file": "angbu_d10_3.png",
+      "x": 242,
+      "y": 325,
+      "w": 19,
+      "h": 24
+    }
+  ],
+  "d01": [
+    {
+      "digit": 0,
+      "file": "angbu_d01_0.png",
+      "x": 257,
+      "y": 324,
+      "w": 19,
+      "h": 23
+    },
+    {
+      "digit": 1,
+      "file": "angbu_d01_1.png",
+      "x": 261,
+      "y": 325,
+      "w": 11,
+      "h": 21
+    },
+    {
+      "digit": 2,
+      "file": "angbu_d01_2.png",
+      "x": 256,
+      "y": 324,
+      "w": 20,
+      "h": 24
+    },
+    {
+      "digit": 3,
+      "file": "angbu_d01_3.png",
+      "x": 257,
+      "y": 323,
+      "w": 20,
+      "h": 24
+    },
+    {
+      "digit": 4,
+      "file": "angbu_d01_4.png",
+      "x": 256,
+      "y": 320,
+      "w": 20,
+      "h": 26
+    },
+    {
+      "digit": 5,
+      "file": "angbu_d01_5.png",
+      "x": 257,
+      "y": 323,
+      "w": 18,
+      "h": 24
+    },
+    {
+      "digit": 6,
+      "file": "angbu_d01_6.png",
+      "x": 257,
+      "y": 324,
+      "w": 19,
+      "h": 23
+    },
+    {
+      "digit": 7,
+      "file": "angbu_d01_7.png",
+      "x": 258,
+      "y": 323,
+      "w": 19,
+      "h": 23
+    },
+    {
+      "digit": 8,
+      "file": "angbu_d01_8.png",
+      "x": 257,
+      "y": 324,
+      "w": 19,
+      "h": 23
+    },
+    {
+      "digit": 9,
+      "file": "angbu_d01_9.png",
+      "x": 257,
+      "y": 324,
+      "w": 19,
+      "h": 23
+    }
+  ],
+  "seal": [
+    {
+      "index": 0,
+      "word": "새벽녘",
+      "file": "angbu_seal_0.png",
+      "x": 178,
+      "y": 292,
+      "w": 36,
+      "h": 64
+    },
+    {
+      "index": 1,
+      "word": "아침",
+      "file": "angbu_seal_1.png",
+      "x": 178,
+      "y": 302,
+      "w": 35,
+      "h": 47
+    },
+    {
+      "index": 2,
+      "word": "한낮",
+      "file": "angbu_seal_2.png",
+      "x": 178,
+      "y": 302,
+      "w": 35,
+      "h": 47
+    },
+    {
+      "index": 3,
+      "word": "해거름",
+      "file": "angbu_seal_3.png",
+      "x": 178,
+      "y": 292,
+      "w": 36,
+      "h": 64
+    },
+    {
+      "index": 4,
+      "word": "저녁",
+      "file": "angbu_seal_4.png",
+      "x": 178,
+      "y": 302,
+      "w": 35,
+      "h": 47
+    },
+    {
+      "index": 5,
+      "word": "한밤",
+      "file": "angbu_seal_5.png",
+      "x": 178,
+      "y": 302,
+      "w": 35,
+      "h": 47
+    }
+  ]
+}

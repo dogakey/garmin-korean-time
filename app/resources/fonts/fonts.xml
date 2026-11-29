@@ -1,0 +1,7 @@
+<fonts>
+    <font id="FontHanjiWd" filename="hanji_wd_21.fnt" antialias="true"/>
+    <font id="FontHanjiDig" filename="hanji_dig_24.fnt" antialias="true"/>
+    <font id="FontHanjiSeal" filename="hanji_seal_20.fnt" antialias="true"/>
+    <font id="FontOrlojWd" filename="orloj_wd_27.fnt" antialias="true"/>
+    <font id="FontOrlojDig" filename="orloj_dig_29.fnt" antialias="true"/>
+</fonts>
