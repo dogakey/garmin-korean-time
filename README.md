@@ -1,5 +1,7 @@
 # Korean Time — Garmin Connect IQ watch face (454×454)
 
+[한국어](README.ko.md) | **English**
+
 Three watch faces inspired by traditional Korean timekeeping, in one Connect IQ
 app. The face changes **every time you raise your wrist** in the order
 Changho → Angbuilgu → Cheonmun.
