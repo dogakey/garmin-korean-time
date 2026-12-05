@@ -31,8 +31,8 @@ All 16 compile without errors. The artwork is pre-rendered at 454×454, so other
 screen sizes need the backgrounds re-baked (`tools/bake_assets.py`) and the
 pixel coordinates in the renderers adjusted.
 
-This is a personal project, not published on the Connect IQ Store. Feel free
-to fork it, adapt it to other devices, or publish your own version.
+Available for free on the [Garmin Connect IQ Store](https://apps.garmin.com/apps/08d43ce9-0072-4843-b436-04364d5e0ea1).
+Feel free to fork it, adapt it to other devices, or build your own version.
 
 ## Build
 
